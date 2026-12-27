@@ -1,6 +1,6 @@
-# Chew Zhi Xin — AI Research & Engineering
+# Chew Zhi Xin
 
-A work-focused portfolio for AI research and software engineering, built as a static site for GitHub Pages.
+A simple, static portfolio for GitHub Pages.
 
 ## Preview locally
 
@@ -14,9 +14,9 @@ Then open `http://localhost:8000`.
 
 ## Customize
 
-- Update the project descriptions and role details in `index.html` as the work evolves.
+- Update the introduction and selected work in `index.html`.
 - Replace the portrait placeholder with a photo when ready.
-- Replace the LinkedIn search links with your direct LinkedIn profile URL when available.
-- Update colors and typography in `styles.css`.
+- Replace the LinkedIn search URL with your direct profile URL when available.
+- Make any small styling changes in `styles.css`.
 
 This site is ready to publish from the repository root with GitHub Pages.
