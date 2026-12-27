@@ -15,6 +15,7 @@ Then open `http://localhost:8000`.
 ## Customize
 
 - Update the name, introduction, project names, and social links in `index.html`.
+- Replace the résumé link, experience, education, toolbox, and “currently exploring” items with your real details.
 - Replace the portrait placeholder and project mockups with real images or case studies.
 - Update the colors and typography in `styles.css`.
 - Replace `hello@example.com` with your real email address.
