@@ -4,88 +4,62 @@
 
 body {
   margin: 0;
-  color: #222;
   background: #fff;
+  color: #222;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.65;
 }
 
-a {
-  color: #2457a6;
-}
-
-a:hover {
-  color: #163b77;
-}
-
 .page {
-  width: min(860px, calc(100% - 40px));
-  margin: 54px auto 36px;
+  width: min(100% - 40px, 760px);
+  margin: 64px auto 96px;
 }
 
-.profile {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 42px;
-  padding-bottom: 28px;
-}
-
-.profile-copy {
-  max-width: 600px;
+h1,
+h2,
+h3 {
+  color: #171717;
+  line-height: 1.3;
 }
 
 h1 {
-  margin: 0 0 2px;
-  font-size: 34px;
-  line-height: 1.25;
-}
-
-.subtitle {
-  margin: 0 0 20px;
-  color: #555;
-}
-
-.profile-copy > p:not(.subtitle) {
-  margin: 0 0 12px;
-}
-
-.profile-link {
-  margin-top: 18px !important;
-}
-
-.photo-placeholder {
-  flex: 0 0 170px;
-  height: 210px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #ddd;
-  background: #f7f7f7;
-  color: #777;
-  font-size: 13px;
-}
-
-section {
-  margin-top: 25px;
-}
-
-h2 {
-  margin: 0 0 14px;
-  padding-bottom: 5px;
-  border-bottom: 1px solid #ddd;
-  font-size: 23px;
+  margin: 0;
+  font-size: 32px;
   font-weight: 600;
 }
 
-.work-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.subtitle {
+  margin: 4px 0 20px;
+  color: #555;
 }
 
-.work-list li {
-  padding: 10px 0 13px;
+.intro > p:not(.subtitle, .links) {
+  max-width: 680px;
+  margin: 0;
+}
+
+a {
+  color: #1756a9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.links {
+  margin: 14px 0 52px;
+}
+
+h2 {
+  margin: 0 0 18px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.work-item {
+  margin: 0 0 22px;
 }
 
 h3 {
@@ -94,40 +68,13 @@ h3 {
   font-weight: 600;
 }
 
-.work-list p {
+.work-item p {
   margin: 3px 0 0;
-  color: #555;
-}
-
-footer {
-  margin-top: 44px;
-  padding-top: 10px;
-  border-top: 1px solid #eee;
-  color: #777;
-  font-size: 13px;
-}
-
-footer p {
-  margin: 0;
+  color: #444;
 }
 
 @media (max-width: 600px) {
   .page {
-    margin-top: 32px;
-  }
-
-  .profile {
-    flex-direction: column-reverse;
-    gap: 20px;
-  }
-
-  .photo-placeholder {
-    flex-basis: auto;
-    width: 130px;
-    height: 155px;
-  }
-
-  h1 {
-    font-size: 30px;
+    margin-top: 40px;
   }
 }

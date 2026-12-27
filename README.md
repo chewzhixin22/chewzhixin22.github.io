@@ -1,6 +1,6 @@
 # Chew Zhi Xin
 
-A simple, static portfolio for GitHub Pages.
+A simple, text-first personal research and work page for GitHub Pages.
 
 ## Preview locally
 
@@ -14,9 +14,9 @@ Then open `http://localhost:8000`.
 
 ## Customize
 
-- Update the introduction and selected work in `index.html`.
-- Replace the portrait placeholder with a photo when ready.
-- Replace the LinkedIn search URL with your direct profile URL when available.
-- Make any small styling changes in `styles.css`.
+- Edit the introduction and work descriptions in `index.html`.
+- Add a photo to the introduction when you are ready.
+- Replace the LinkedIn search link with your direct profile URL when available.
+- Adjust the simple layout in `styles.css`.
 
 This site is ready to publish from the repository root with GitHub Pages.
