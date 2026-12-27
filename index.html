@@ -4,90 +4,92 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Chew Zhi Xin — Software Engineer at AMD exploring AI research and engineering.">
-  <title>Chew Zhi Xin</title>
+  <meta name="theme-color" content="#ffffff">
+  <title>Chew Zhi Xin — Research &amp; Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="page" id="top">
-    <header class="profile">
-      <div class="profile-topline">
-        <a class="wordmark" href="#top">ZX<span>.</span></a>
-        <span class="availability"><i></i> Building &amp; exploring</span>
-      </div>
-      <div class="profile-main">
-        <div class="profile-copy">
-          <p class="kicker">AI research <span>·</span> Software engineering</p>
-          <h1>Chew Zhi Xin</h1>
-          <p class="role">Software Engineer at AMD</p>
-          <p class="intro">I build software at AMD and explore ideas in AI through hands-on research and experiments. This page is a home for a few things I’m working on.</p>
-          <p class="profile-links"><a href="https://www.linkedin.com/search/results/people/?keywords=Chew%20Zhi%20Xin" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a></p>
-        </div>
-        <div class="portrait" role="img" aria-label="Portrait photo placeholder">
-          <span class="portrait-initials">ZX</span>
-          <span class="portrait-note">YOUR PHOTO<br>GOES HERE</span>
-          <span class="portrait-orbit"></span>
-        </div>
-      </div>
-      <div class="profile-bottom">
-        <span>SELECTED WORK</span><span>AI &amp; SOFTWARE <i>↓</i></span>
-      </div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Chew Zhi Xin, home">C<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Chew%20Zhi%20Xin" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
+
+    <section class="profile" aria-labelledby="profile-name">
+      <div class="profile-copy">
+        <p class="eyebrow"><span></span> AI research &amp; software engineering</p>
+        <h1 id="profile-name">Chew Zhi Xin</h1>
+        <p class="role">Software Engineer at AMD</p>
+        <p class="intro">I build software at AMD and explore ideas in AI through hands-on research and experiments. This page collects a few things I’m working on.</p>
+        <a class="profile-link" href="https://www.linkedin.com/search/results/people/?keywords=Chew%20Zhi%20Xin" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="portrait">
+        <img src="picture%20of%20me.png" alt="Chew Zhi Xin">
+        <figcaption>Chew Zhi Xin</figcaption>
+      </figure>
+    </section>
 
     <section class="work" id="work" aria-labelledby="work-heading">
       <div class="section-heading">
         <div>
-          <p class="kicker">A few things I’m working on</p>
+          <p class="eyebrow">Selected work</p>
           <h2 id="work-heading">Research &amp; projects</h2>
         </div>
-        <span class="work-count">03 <i>PROJECTS</i></span>
+        <span class="work-count">01—03</span>
       </div>
 
-      <div class="project-grid">
-        <article class="work-item project-featured">
-          <div class="project-art halo-art" aria-hidden="true">
-            <span class="art-label">01 / IN PROGRESS</span>
-            <i class="halo-ring ring-one"></i><i class="halo-ring ring-two"></i><i class="halo-ring ring-three"></i>
-            <b>H</b><span class="art-caption">HALO<br>HANDS</span>
-          </div>
-          <div class="project-copy">
-            <p class="work-type">Ongoing project <span>·</span> AI</p>
-            <div class="project-title"><h3>Halo Hands</h3><span class="project-arrow">↗</span></div>
-            <p>Working on Halo Hands, a project exploring ideas in a space similar to NVIDIA Noca.</p>
-          </div>
-        </article>
+      <article class="work-item">
+        <span class="work-number">01</span>
+        <div class="work-content">
+          <p class="work-type">Ongoing project <span>·</span> AI</p>
+          <h3>Halo Hands</h3>
+          <p>Working on Halo Hands, a project exploring ideas in a space similar to NVIDIA Noca.</p>
+        </div>
+        <div class="work-visual halo-visual" aria-hidden="true">
+          <span class="visual-caption">HALO / 01</span>
+          <span class="halo-orbit orbit-a"></span>
+          <span class="halo-orbit orbit-b"></span>
+          <span class="halo-core">H</span>
+        </div>
+      </article>
 
-        <article class="work-item">
-          <div class="project-art voice-art" aria-hidden="true">
-            <span class="art-label">02 / EXPERIMENT</span>
-            <span class="model-chip">QWEN <b>0.4B</b></span>
-            <div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <span class="art-caption">WEIGHTS<br>IN MOTION</span>
-          </div>
-          <div class="project-copy">
-            <p class="work-type">Experiment <span>·</span> Voice models</p>
-            <div class="project-title"><h3>Weight-space programming with Qwen 0.4B</h3><span class="project-arrow">↗</span></div>
-            <p>Testing weight-space programming on the Qwen 0.4B voice model.</p>
-          </div>
-        </article>
+      <article class="work-item">
+        <span class="work-number">02</span>
+        <div class="work-content">
+          <p class="work-type">Experiment <span>·</span> Voice models</p>
+          <h3>Weight-space programming with Qwen 0.4B</h3>
+          <p>Testing weight-space programming on the Qwen 0.4B voice model.</p>
+        </div>
+        <div class="work-visual voice-visual" aria-hidden="true">
+          <span class="visual-caption">QWEN / 0.4B</span>
+          <div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="visual-bottom">WEIGHT SPACE</span>
+        </div>
+      </article>
 
-        <article class="work-item">
-          <div class="project-art amd-art" aria-hidden="true">
-            <span class="art-label">03 / ENGINEERING</span>
-            <span class="amd-wordmark">amd<span>▰</span></span>
-            <span class="amd-lines"></span>
-            <span class="art-caption">SOFTWARE<br>ENGINEERING</span>
-          </div>
-          <div class="project-copy">
-            <p class="work-type">Industry <span>·</span> Software engineering</p>
-            <div class="project-title"><h3>AMD</h3><span class="project-arrow">↗</span></div>
-            <p>My software engineering work at AMD. For more, connect with me on LinkedIn.</p>
-          </div>
-        </article>
-      </div>
+      <article class="work-item">
+        <span class="work-number">03</span>
+        <div class="work-content">
+          <p class="work-type">Industry <span>·</span> Software engineering</p>
+          <h3>AMD</h3>
+          <p>My software engineering work at AMD. For more, connect with me on LinkedIn.</p>
+        </div>
+        <div class="work-visual amd-visual" aria-hidden="true">
+          <span class="visual-caption">INDUSTRY / 03</span>
+          <span class="amd-wordmark">amd<span>▰</span></span>
+          <span class="amd-outline"></span>
+        </div>
+      </article>
     </section>
 
     <footer>
-      <span>© <span id="year"></span> CHEW ZHI XIN</span>
+      <span>© <span id="year"></span> Chew Zhi Xin</span>
       <a href="https://www.linkedin.com/search/results/people/?keywords=Chew%20Zhi%20Xin" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
     </footer>
   </main>
