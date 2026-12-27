@@ -1,6 +1,6 @@
-# Chew Zhi Xin
+# Chew Zhi Xin — AI Research & Engineering
 
-A simple, text-first personal research and work page for GitHub Pages.
+A work-focused portfolio for AI research and software engineering, built as a static site for GitHub Pages.
 
 ## Preview locally
 
@@ -12,11 +12,14 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
+The standalone **Little Library** demo is at `http://localhost:8000/little-library.html`. Its sample notes and local search logic are in `little-library.js`; it needs no API keys or backend.
+
 ## Customize
 
-- Edit the introduction and work descriptions in `index.html`.
-- Add a photo to the introduction when you are ready.
-- Replace the LinkedIn search link with your direct profile URL when available.
-- Adjust the simple layout in `styles.css`.
+- Update the project descriptions and role details in `index.html` as the work evolves.
+- Replace `picture of me.png` to change the portrait photo.
+- Replace the LinkedIn search links with your direct LinkedIn profile URL when available.
+- Update colors and typography in `styles.css`.
+- Update the Little Library's sample collection and ranking behavior in `little-library.js`.
 
 This site is ready to publish from the repository root with GitHub Pages.

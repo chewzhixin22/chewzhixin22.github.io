@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A tiny, cozy search engine for little notes. Search locally, no account or API needed.">
+  <meta name="theme-color" content="#fffaf4">
+  <title>Little Library — tiny notes, found</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="little-library.css">
+</head>
+<body>
+  <main class="library">
+    <header class="library-header">
+      <a class="back-link" href="index.html">← Back to portfolio</a>
+      <span class="header-mark" aria-hidden="true">little library <b>♥</b></span>
+    </header>
+
+    <section class="welcome" aria-labelledby="page-title">
+      <div class="welcome-sticker sticker-sun" aria-hidden="true">☼</div>
+      <div class="welcome-sticker sticker-flower" aria-hidden="true">✿</div>
+      <p class="tiny-label"><span></span> A pocket-sized search engine</p>
+      <h1 id="page-title">Find a little <em>something.</em></h1>
+      <p class="welcome-copy">A tiny library of happy thoughts, curious facts, and small reminders. Pick a shelf or search for a word.</p>
+
+      <form class="search-form" role="search">
+        <label class="sr-only" for="note-search">Search little notes</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="note-search" name="q" type="search" placeholder="Try “rain”, “cat”, or “snack”…" autocomplete="off">
+        <button type="submit">Find one <span aria-hidden="true">↗</span></button>
+      </form>
+
+      <div class="suggestions" aria-label="Try a search">
+        <span>Try:</span>
+        <button type="button" data-query="rain">rain</button>
+        <button type="button" data-query="tiny win">tiny win</button>
+        <button type="button" data-query="cat">cat</button>
+      </div>
+    </section>
+
+    <section class="shelf" aria-labelledby="shelf-title">
+      <div class="shelf-heading">
+        <div>
+          <p class="tiny-label">The little shelves</p>
+          <h2 id="shelf-title">Notes to stumble upon</h2>
+        </div>
+        <span class="result-count" id="result-count" aria-live="polite"></span>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter notes by shelf">
+        <button type="button" class="filter-chip is-active" data-shelf="All" aria-pressed="true">All notes</button>
+        <button type="button" class="filter-chip" data-shelf="Soft days" aria-pressed="false">☁ Soft days</button>
+        <button type="button" class="filter-chip" data-shelf="Tiny joys" aria-pressed="false">✿ Tiny joys</button>
+        <button type="button" class="filter-chip" data-shelf="Curious things" aria-pressed="false">✦ Curious things</button>
+      </div>
+
+      <div class="note-grid" id="note-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">૮ ˶ᵔ ᵕ ᵔ˶ ა</span>
+        <p>No note on that shelf just yet.</p>
+        <button type="button" id="reset-search">Show me everything</button>
+      </div>
+    </section>
+
+    <footer class="library-footer">
+      <span>Made with a little curiosity <b>♥</b></span>
+      <span>No accounts, APIs, or cookies. Just notes.</span>
+    </footer>
+  </main>
+  <script src="little-library.js"></script>
+</body>
+</html>
